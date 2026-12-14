@@ -1,0 +1,12 @@
+# 原始下载（可由脚本重新下载/已有副本）
+/data/raw/
+# ArcGIS 中间库与栅格（可由 00–03 脚本重建）
+/data/work/
+# 临时探测与日志
+/_work/
+/data/out/_log_*.txt
+# 往届参考（仅组内）
+/参考资料-请勿外传/
+# Python
+__pycache__/
+*.pyc

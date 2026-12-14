@@ -1,0 +1,17 @@
+ArcMap 工程图层核对（arcpy）
+生成时间：2026-12-15 00:12:31
+mxd：C:\Users\sango\Desktop\地理信息系统\绿地区划分析\成果\绿地区划分析.mxd
+relativePaths=True
+
+公园绿地 OSM（84处）                                  broken=False  source=C:\Users\sango\Desktop\地理信息系统\绿地区划分析\data\work\green.gdb\osm_park_xz
+服务分区：已覆盖 / 一般补绿 / 优先补绿                         broken=False  source=C:\Users\sango\Desktop\地理信息系统\绿地区划分析\data\work\green.gdb\service_zone
+到最近公园的距离（m）                                    broken=False  source=C:\Users\sango\Desktop\地理信息系统\绿地区划分析\data\work\green.gdb\dist_park
+山体阴影                                           broken=False  source=C:\Users\sango\Desktop\地理信息系统\绿地区划分析\data\work\green.gdb\hillshd
+DEM 30m                                        broken=False  source=C:\Users\sango\Desktop\地理信息系统\绿地区划分析\data\work\green.gdb\dem30
+
+图层数：5，断链：0
+预览图：C:\Users\sango\Desktop\地理信息系统\绿地区划分析\成果\预览_ArcMap.png（127074 字节）
+
+说明：ArcGIS 10.8 的 arcpy.mapping 不能写栅格符号系统，ArcMap 里是默认渲染；
+配色、图例、注记以 figs\fig1–fig4 的 Pillow 成图为准。
+本 mxd 用于查看图层、属性与继续编辑。

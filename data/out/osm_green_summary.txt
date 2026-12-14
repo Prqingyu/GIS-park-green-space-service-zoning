@@ -1,0 +1,12 @@
+OSM 绿地要素整理（来源：OpenStreetMap，Overpass 下载 2026-12-14）
+研究区 bbox: 22.2333333,113.5333333,22.3166667,113.6166667
+分类规则：leisure=park/garden/recreation_ground -> park；
+          leisure=nature_reserve | natural=wood/scrub/grassland/heath | landuse=forest | boundary=protected_area -> eco；
+          landuse=grass/meadow/village_green/allotments/orchard -> other_green
+
+park         要素数=84  面积（按经纬度近似）=2.883 km2
+eco          要素数=109  面积（按经纬度近似）=132.434 km2
+other_green  要素数=1782  面积（按经纬度近似）=3.978 km2
+
+被跳过的：{'node': 2, 'inner rings ignored': 20}
+说明：relation 只取 outer 环（inner 环未挖洞）；2 个 node 无面几何跳过。

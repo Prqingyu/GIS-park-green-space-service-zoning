@@ -1,0 +1,14 @@
+* text=auto
+
+# Office 与 ArcGIS 文件按二进制处理
+*.docx binary
+*.xlsx binary
+*.mxd binary
+*.gdb binary
+*.tif binary
+*.png binary
+
+# 脚本统一 LF
+*.py text eol=lf
+*.ps1 text eol=crlf
+*.npy binary
